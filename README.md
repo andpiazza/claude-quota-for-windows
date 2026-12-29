@@ -4,9 +4,9 @@ Shows how much of your Claude 5-hour and weekly quotas you have left, next to th
 
 This is an unofficial personal project. It is not made or endorsed by Anthropic.
 
-![The two tray icons and the panel that opens when you click one](preview.png)
+<img src="preview.png" width="400" alt="The panel open above the taskbar: 62% of the 5-hour quota and 36% of the weekly quota left">
 
-The numbers in this picture are made up.
+The numbers in all pictures here are made up, and the desktop around them is drawn.
 
 ## Uses none of your quota, and leaves your sign-in alone
 
@@ -45,6 +45,8 @@ The panel opens by itself the first time. If Claude Code is missing or signed ou
 
 ## Reading it
 
+<img src="icons.png" width="560" alt="The icons: 5-hour, weekly, low, out of date, needs attention, and both numbers in one icon">
+
 | You see | It means |
 |---|---|
 | Orange bar | 5-hour quota |
@@ -59,9 +61,17 @@ Click a number to see when each quota resets. If your plan has weekly limits for
 
 Right-click a number for options: show percent used, combine both numbers in one icon, turn the 5-minute checks or the alerts off, or stop starting with Windows.
 
+<img src="menu.png" width="400" alt="The right-click menu with its options">
+
+*Illustration. Windows draws the menu in its own style.*
+
 **No numbers next to the clock?** Click the ^ arrow and drag them out. On Windows 11 the app asks Windows once to show them, but that does not always work.
 
 ## Alerts
+
+<img src="alert.png" width="400" alt="A notification: Claude quota is low, 5-hour, 14% left">
+
+*Illustration. Windows draws the notification in its own style.*
 
 Windows shows a notification when a quota has 15% left, and again at 5%. Each level alerts once per window, also if you restart your PC. Click the notification to open the panel. The app checks every 5 minutes, so heavy use can pass a level before the alert appears. Do Not Disturb in Windows can hide alerts.
 
